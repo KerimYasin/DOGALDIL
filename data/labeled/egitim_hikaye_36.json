@@ -1,0 +1,52 @@
+{
+  "kitap": "Konak (eğitim hikâyesi 36 - UZUN EDEBİ CÜMLE)",
+  "karakterler": ["Cemil", "Refika", "Şükrü", "Nesrin"],
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "baslik": "Konak",
+      "cumleler": [
+        {"cumle_id": 1, "metin": "Cemil, akşamın o ağır ve durgun saatinde, yıllardır görmediği konağın kapısından içeri adımını attığında, kalbinin nasıl çarptığını kimseye belli etmemeye çalışıyordu.",
+         "kisiler": [{"kisi": "Cemil", "kelime": "çalışıyordu"}]},
+        {"cumle_id": 2, "metin": "Salonun loş ışığında eski eşyalar bile bir başka hüzünle parıldıyordu.",
+         "kisiler": []},
+        {"cumle_id": 3, "metin": "Onu kapıda karşılayan Refika, yıllar boyunca biriktirdiği bütün sitemleri bir anda unutuverdi.",
+         "kisiler": [{"kisi": "Refika", "kelime": "unutuverdi"}, {"kisi": "Cemil", "kelime": "Onu"}]},
+        {"cumle_id": 4, "metin": "Cemil'in yorgun yüzüne baktıkça içi sızlıyordu.",
+         "kisiler": [{"kisi": "Refika", "kelime": "sızlıyordu"}, {"kisi": "Cemil", "kelime": "Cemil'in"}]},
+        {"cumle_id": 5, "metin": "Eğilerek selam veren yaşlı uşak, ikisini de büyük salona buyur etti.",
+         "kisiler": [{"kisi": "Cemil", "kelime": "ikisini"}, {"kisi": "Refika", "kelime": "ikisini"}]},
+        {"cumle_id": 6, "metin": "Şükrü, pencerenin önündeki koltukta, elinde sönmüş bir piposuyla oturmuş, dışarıyı seyrediyordu.",
+         "kisiler": [{"kisi": "Şükrü", "kelime": "seyrediyordu"}]},
+        {"cumle_id": 7, "metin": "Cemil ona doğru ilerledi ve omzuna usulca dokundu.",
+         "kisiler": [{"kisi": "Cemil", "kelime": "ilerledi"}, {"kisi": "Şükrü", "kelime": "ona"}, {"kisi": "Cemil", "kelime": "dokundu"}]},
+        {"cumle_id": 8, "metin": "Şükrü irkilerek döndü, onu görünce gözleri faltaşı gibi açıldı.",
+         "kisiler": [{"kisi": "Şükrü", "kelime": "döndü"}, {"kisi": "Cemil", "kelime": "onu"}, {"kisi": "Şükrü", "kelime": "açıldı"}]},
+        {"cumle_id": 9, "metin": "Yıllardır küs oldukları o günden beri birbirlerinin yüzüne bile bakmamışlardı.",
+         "kisiler": [{"kisi": "Cemil", "kelime": "bakmamışlardı"}, {"kisi": "Şükrü", "kelime": "bakmamışlardı"}]},
+        {"cumle_id": 10, "metin": "O sırada içeri giren Nesrin, ortamdaki gerginliği hemen sezdi.",
+         "kisiler": [{"kisi": "Nesrin", "kelime": "sezdi"}]},
+        {"cumle_id": 11, "metin": "İncelikle araya girerek ikisine de birer kadeh ikram etti.",
+         "kisiler": [{"kisi": "Nesrin", "kelime": "etti"}, {"kisi": "Cemil", "kelime": "ikisine"}, {"kisi": "Şükrü", "kelime": "ikisine"}]},
+        {"cumle_id": 12, "metin": "Cemil, kadehini alırken Şükrü'ye bakıp hafifçe gülümsedi.",
+         "kisiler": [{"kisi": "Cemil", "kelime": "gülümsedi"}, {"kisi": "Şükrü", "kelime": "Şükrü'ye"}]},
+        {"cumle_id": 13, "metin": "Bu gülümsemede yılların öfkesinden eser yoktu.",
+         "kisiler": []},
+        {"cumle_id": 14, "metin": "Şükrü'nün gözleri yavaş yavaş yumuşadı.",
+         "kisiler": [{"kisi": "Şükrü", "kelime": "Şükrü'nün"}]},
+        {"cumle_id": 15, "metin": "Refika, bu beklenmedik yakınlaşmayı görünce sevinçten ağlayacak gibi oldu.",
+         "kisiler": [{"kisi": "Refika", "kelime": "oldu"}]},
+        {"cumle_id": 16, "metin": "Nesrin hepsini sıcak bir sofraya davet etti.",
+         "kisiler": [{"kisi": "Nesrin", "kelime": "etti"}]},
+        {"cumle_id": 17, "metin": "O akşam konak, çok uzun zamandır duymadığı kahkahalarla doldu.",
+         "kisiler": []},
+        {"cumle_id": 18, "metin": "Cemil, başını kaldırıp eski dostlarına tek tek baktığında, döndüğüne bin kez şükretti.",
+         "kisiler": [{"kisi": "Cemil", "kelime": "şükretti"}]},
+        {"cumle_id": 19, "metin": "Şükrü onun elini sıktı, hiç bırakmak istemezcesine.",
+         "kisiler": [{"kisi": "Şükrü", "kelime": "sıktı"}, {"kisi": "Cemil", "kelime": "onun"}]},
+        {"cumle_id": 20, "metin": "Geç vakte kadar kimse o salondan ayrılmak istemedi.",
+         "kisiler": []}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+[
+  {
+    "context": "Ahmet kitapçıya gitti. Orada en sevdiği romanı buldu ve hemen satın aldı. Akşam eve döndüğünde onu okumaya başladı.",
+    "question": "Son cümledeki 'onu' zamiri neyi işaret etmektedir?",
+    "answer": "roman"
+  },
+  {
+    "context": "Elif ile Zeynep parkta buluştu. O, yanında bisikletini getirmişti. İkisi saat boyunca pedal çevirdi.",
+    "question": "İkinci cümledeki 'o' zamiri kimi işaret etmektedir?",
+    "answer": "Elif veya Zeynep (bağlamdan belirlenemeyen belirsiz atıf)"
+  },
+  {
+    "context": "Dedektif kapıyı açtı. İçeride eski bir yazı masası duruyordu. Onun üzerinde sararmış bir mektup vardı.",
+    "question": "'Onun' zamiri neyi işaret etmektedir?",
+    "answer": "yazı masası"
+  },
+  {
+    "context": "Müdür toplantı salonuna girdi. Herkes ayağa kalktı çünkü onu saygıyla karşılamak gelenekten geliyordu.",
+    "question": "'Onu' zamiri kimi işaret etmektedir?",
+    "answer": "müdür"
+  },
+  {
+    "context": "Çocuk köpeğini bahçeye çıkardı. O, hemen çimlerin üzerinde koşmaya başladı.",
+    "question": "İkinci cümledeki 'o' zamiri kimi ya da neyi işaret etmektedir?",
+    "answer": "köpek"
+  },
+  {
+    "context": "Ressam tablosunu sergi salonuna taşıdı. Ziyaretçiler onu hayranlıkla izledi. Saatler sonra bir koleksiyoner onu satın almak istedi.",
+    "question": "Üçüncü cümledeki 'onu' zamiri neyi işaret etmektedir?",
+    "answer": "tablo"
+  },
+  {
+    "context": "Hâkim kararını açıkladı. Avukat buna itiraz etti; ona göre deliller yeterince değerlendirilmemişti.",
+    "question": "'Ona göre' ifadesindeki 'o' zamiri kimi işaret etmektedir?",
+    "answer": "avukat"
+  },
+  {
+    "context": "Yaşlı adam deniz kıyısında oturuyordu. Yanındaki çocuk ona bir şeyler sordu. O, gülümseyerek cevap verdi.",
+    "question": "Son cümledeki 'o' zamiri kimi işaret etmektedir?",
+    "answer": "yaşlı adam"
+  },
+  {
+    "context": "Kaptan gemiyi limana yanaştırdı. Mürettebat onu alkışladı.",
+    "question": "'Onu' zamiri kimi işaret etmektedir?",
+    "answer": "kaptan"
+  },
+  {
+    "context": "Mühendis projeyi sundu. Yönetim kurulu bunu beğendi ve onu uygulamaya koymak istedi.",
+    "question": "Son cümledeki 'onu' zamiri neyi işaret etmektedir?",
+    "answer": "proje"
+  },
+  {
+    "context": "Annesi her sabah erken kalkardı. Kahvaltıyı hazırlar, sonra onu uyandırırdı.",
+    "question": "'Onu' zamiri kimi işaret etmektedir?",
+    "answer": "çocuk (anlatıcının çocuğu veya evdeki kişi)"
+  },
+  {
+    "context": "Öğretmen tahtaya bir denklem yazdı. Öğrenciler onu anlamaya çalıştı.",
+    "question": "'Onu' zamiri neyi işaret etmektedir?",
+    "answer": "denklem"
+  },
+  {
+    "context": "Doktor hastaya ilacı tarif etti. Onu düzenli kullanması gerektiğini söyledi.",
+    "question": "'Onu' zamiri neyi işaret etmektedir?",
+    "answer": "ilaç"
+  },
+  {
+    "context": "Meral ile Selin aynı şirkette çalışıyordu. Patron onu terfi ettirdi.",
+    "question": "'Onu' zamiri kimi işaret etmektedir?",
+    "answer": "Meral veya Selin (bağlamdan belirlenemeyen belirsiz atıf)"
+  },
+  {
+    "context": "Yazar romanını bitirdi ve onu yayınevine gönderdi.",
+    "question": "'Onu' zamiri neyi işaret etmektedir?",
+    "answer": "roman"
+  },
+  {
+    "context": "Bahçıvan çiçekleri suladı. Onlar sabahın erken saatlerinde açmıştı.",
+    "question": "'Onlar' zamiri neyi işaret etmektedir?",
+    "answer": "çiçekler"
+  },
+  {
+    "context": "Ahmet ve Mehmet maça gitti. Onlar takımlarını büyük bir heyecanla destekledi.",
+    "question": "'Onlar' zamiri kimleri işaret etmektedir?",
+    "answer": "Ahmet ve Mehmet"
+  },
+  {
+    "context": "Köyde eski bir çeşme vardı. Ondan su içmek için köylüler sıraya girerdi.",
+    "question": "'Ondan' zamiri neyi işaret etmektedir?",
+    "answer": "çeşme"
+  },
+  {
+    "context": "Polis şüpheliyi yakaladı. Onu sorgulamak için karakola götürdü.",
+    "question": "'Onu' zamiri kimi işaret etmektedir?",
+    "answer": "şüpheli"
+  },
+  {
+    "context": "Kütüphaneci eski kitapları raftan aldı. Onları yeni bir dolaba yerleştirdi.",
+    "question": "'Onları' zamiri neyi işaret etmektedir?",
+    "answer": "eski kitaplar"
+  },
+  {
+    "context": "Genç ressam ilk sergisini açtı. Eleştirmenler onun eserlerini övdü.",
+    "question": "'Onun' zamiri kimi işaret etmektedir?",
+    "answer": "genç ressam"
+  },
+  {
+    "context": "Turist haritayı çıkardı. Onu dikkatlice inceledi ama yolu bulamadı.",
+    "question": "'Onu' zamiri neyi işaret etmektedir?",
+    "answer": "harita"
+  },
+  {
+    "context": "Sekreter mektubu zarflara koydu. Onları sabah postaya verecekti.",
+    "question": "'Onları' zamiri neyi işaret etmektedir?",
+    "answer": "zarflar (içindeki mektuplarla birlikte)"
+  },
+  {
+    "context": "Sporcu antrenmanı bitirince soyunma odasına gitti. Orada onu koçu bekliyordu.",
+    "question": "'Onu' zamiri kimi işaret etmektedir?",
+    "answer": "sporcu"
+  },
+  {
+    "context": "Çiftçi tarlasını sürdü. Tohumları attı ve onların çimlenmesini bekledi.",
+    "question": "'Onların' zamiri neyi işaret etmektedir?",
+    "answer": "tohumlar"
+  }
+]

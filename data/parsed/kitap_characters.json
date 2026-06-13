@@ -1,0 +1,73 @@
+{
+  "kitap": "© TÜRKİYE İŞ BANKASI KÜLTÜR YAYINLARI, 2015",
+  "characters": {
+    "major": [
+      {
+        "id": "bayan",
+        "canonical": "Bayan Irene",
+        "aliases": [
+          "Bayan Irene"
+        ],
+        "tip": "major"
+      },
+      {
+        "id": "irene",
+        "canonical": "Irene",
+        "aliases": [
+          "Irene"
+        ],
+        "tip": "major"
+      },
+      {
+        "id": "bayan",
+        "canonical": "Bayan Wagner",
+        "aliases": [
+          "Bayan Wagner"
+        ],
+        "tip": "major"
+      }
+    ],
+    "minor": [
+      {
+        "id": "aylin",
+        "canonical": "Aylin",
+        "aliases": [
+          "Aylin"
+        ],
+        "tip": "minor"
+      },
+      {
+        "id": "selma",
+        "canonical": "Selma",
+        "aliases": [
+          "Selma"
+        ],
+        "tip": "minor"
+      },
+      {
+        "id": "i̇mran",
+        "canonical": "İmran",
+        "aliases": [
+          "İmran"
+        ],
+        "tip": "minor"
+      },
+      {
+        "id": "fritz",
+        "canonical": "Fritz",
+        "aliases": [
+          "Fritz"
+        ],
+        "tip": "minor"
+      },
+      {
+        "id": "güveler",
+        "canonical": "Güveler",
+        "aliases": [
+          "Güveler"
+        ],
+        "tip": "minor"
+      }
+    ]
+  }
+}

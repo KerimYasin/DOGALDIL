@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Sanal ortam
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model dosyaları (büyük binary dosyalar)
+lora_adapter/
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+
+# Ortam değişkenleri (gerçek anahtarlar — .env.example git'e eklenir)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Büyük veri setleri (isteğe bağlı olarak .gitignore'dan çıkarılabilir)
+# data/labeled/dataset_taslak_labeled_clean.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log dosyaları
+*.log
+logs/
+
+# Geçici dosyalar
+*.tmp
+*.bak

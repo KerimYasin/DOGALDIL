@@ -1,0 +1,2292 @@
+{
+  "kaynak": "mai-ve-siyah2_cumleler.json",
+  "model": "gemma2:9b",
+  "karakterler": [
+    "Ahmet Cemil",
+    "Hüseyin Nazmi",
+    "Ali Şekip",
+    "Hüseyin Baha Efendi",
+    "Ahmet Şevki Efendi",
+    "Raci",
+    "Sait"
+  ],
+  "pencere": 5,
+  "cumleler": [
+    {
+      "cumle_id": 1,
+      "cumle": "Sofranın etrafında yedi kişiydiler.",
+      "kisiler": [
+        {
+          "kisi": "Hüseyin Baha Efendi",
+          "kelime": "yedi"
+        },
+        {
+          "kisi": "Ahmet Şevki Efendi",
+          "kelime": "yedi"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "yedi"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "yedi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 2,
+      "cumle": "Bir gün, Mir’at-ı Şuûn sahib-i imtiyazı Hüseyin Baha Efendi, matbaaya çehresinde bir başka sevinç parıldayarak girdiği zaman dört nüshadan beri devam eden “Dahilî Sanatlar” makalesinin altına son kelimesini iri bir yazı şeklinde karalamakla meşgul olan başmuharrir Ali Şekip’e demişti ki:",
+      "kisiler": [
+        {
+          "kisi": "Hüseyin Baha Efendi",
+          "kelime": "girdiği"
+        },
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "karalamakla"
+        },
+        {
+          "kisi": "Hüseyin Baha Efendi",
+          "kelime": "demişti"
+        }
+      ]
+    },
+    {
+      "cumle_id": 3,
+      "cumle": "— Yarın değil öbür gün Mirat-ı Şuun onuncu senesinin üç yüz altmış beşinci gününü ikmal ediyor.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 4,
+      "cumle": "Çarşamba günü için…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 5,
+      "cumle": "Ali Şekip hemen cevap vermişti:",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "vermişti"
+        }
+      ]
+    },
+    {
+      "cumle_id": 6,
+      "cumle": "— Hiçbir şey yazamam.",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "yazamam"
+        }
+      ]
+    },
+    {
+      "cumle_id": 7,
+      "cumle": "Ziyafet verilmeyince bir satır yazı yok.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 8,
+      "cumle": "Bu gece işte, Tepebaşı Bahçesi’nde yazı heyetine o ziyafet veriliyordu.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 9,
+      "cumle": "Davetliler Mir’at-ı Şuûn ceridesi muharrirlerinden ibaretti.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 10,
+      "cumle": "Bütün bu gençler dört saat hep içmişler, bir saat hep yemişlerdi.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 11,
+      "cumle": "Şimdi parmaklarının arasında karnı doyduktan sonra yalnız meşgul olmak için oyalananlara mahsus gevşek bir eda ile yavaş yavaş yuvarladığı bir elmanın kabuğunu bir parçada çıkarmaya çalışan Ali Şekip’ten başka hepsi, sandalyelerinin vaziyetini tebdil etmişler; sofradan az çok çekilmişlerdi.",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "yuvarladığı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 12,
+      "cumle": "Sofrada artık yemek sonuna mahsus bir dağınıklık hüküm sürüyordu; kahvenin gelmesine kadar unutularak bırakılıvermiş elma, portakal kabuklarıyla dolu son tabaklar, diplerinde kırmızı cür’alar görünen şarap kadehlerinin yanında duruyor; sofranın kenarından yer yer çıkan tütün dumanı bir müddet dalgalanarak lambanın etrafında dönen bir bulut teşkil ettikten sonra dağılıyor; beyaz örtünün üzerinde yüksek yemiş tabaklarının, sürahilerin, kadehlerin, oraya bırakılmış bir fesin şarap lekelerine karışan gölgeleri lambanın oynak ziyası altında gâh küçülüp gâh büyüyor…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 13,
+      "cumle": "Şurada devrilmiş bir tuzluk…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 14,
+      "cumle": "Ötede birisinin can sıkıntısıyla üççataldan teşkiline çalıştığı bir ehram…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 15,
+      "cumle": "Yer yer tabakların üzerine yahut şişelerin yanına bırakılmış peşkirler…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 16,
+      "cumle": "Düşmüş de kaldırılmasına üşenilmiş bir bardak…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 17,
+      "cumle": "Sofrayı baştanbaşa örten bir kargaşalık, sanki yedi kuvvetli çenenin hücumundan yorgun düşmüş, melûl bir enkaz kümesi şeklinde serilmiş bir sofra…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 18,
+      "cumle": "Hepsi başka bir vaziyetteydi; bir tarafta Ahmet Cemil -latif kıvrıntılarla bükülerek kulaklarından dolaşan uzun sarı saçları ensesine dökülmüş bir genç- ellerini ceplerine sokmuş, bacaklarını uzatmış, ağzında sallanan sigarasının mini mini bulutlarına süzgün gözlerle dalmış düşünüyor; ta öbür ucunda Sait, Raci -arkadaşlarının şaireyn diyerek alay ettikleri iki genç şair- diğer bir şairin ayağına ip takmış sürüklüyorlar; biri -kısa, zayıf, kuru, öyle ki susuz bir yerde yetişmiş zannolunur- yanında boş kalmış bir sandalyeye eğilerek iki sandalye ötede sahib-i imtiyaz Hüseyin Baha’nın idare memuru Ahmet Şevki’ye tevdi ettiği dertlerini dinlemek için kulak kabartıyor; kafaları buharla şişmiş olan bütün bu adamlar geciken kahveyi bekleyerek orada, şu perişan sofranın kenarında yarım kalmış sözleri ikmal ediyorlardı.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "düşünüyor"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "sürüklüyorlar"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "sürüklüyorlar"
+        }
+      ]
+    },
+    {
+      "cumle_id": 19,
+      "cumle": "Herkes söylüyor, hiç kimse dinlemiyordu.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 20,
+      "cumle": "Ahenksiz, vezinsiz aletlerden mürekkep bir musiki heyeti gibi mukaddimesiz, müntehasız kırık dökük muhavereler, çok içilmiş, çok yenmiş zamanlara mahsus bir serseri fikir ve lisan akışı…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 21,
+      "cumle": "Ali Şekip elmasını soymuştu, bozmayarak, sakatlamayarak çıkarmaya muvaffak olduğu kabuğu karşıda şaireynin arasına fırlattı:",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "soymuştu"
+        }
+      ]
+    },
+    {
+      "cumle_id": 22,
+      "cumle": "— Raci!",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "Raci!"
+        }
+      ]
+    },
+    {
+      "cumle_id": 23,
+      "cumle": "Seni çatlattım, dedi.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "çatlattım"
+        }
+      ]
+    },
+    {
+      "cumle_id": 24,
+      "cumle": "Onlar lakırdılarını kesmediler, Raci diyordu ki:",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "diyordu"
+        }
+      ]
+    },
+    {
+      "cumle_id": 25,
+      "cumle": "— Bak fikirlerimin neticesini söyleyeyim.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "söyleyeyim"
+        }
+      ]
+    },
+    {
+      "cumle_id": 26,
+      "cumle": "Onda tek bir şey var: “Yalnız ben yazayım, benden başka kimse yazmasın” diyor…",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "yazayım"
+        }
+      ]
+    },
+    {
+      "cumle_id": 27,
+      "cumle": "— Demek, edebiyat inhisarı!",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "demek"
+        }
+      ]
+    },
+    {
+      "cumle_id": 28,
+      "cumle": "Sahib-i imtiyazı: Hüseyin Nazmi.",
+      "kisiler": [
+        {
+          "kisi": "Hüseyin Nazmi",
+          "kelime": "Sahib-i imtiyazı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 29,
+      "cumle": "Raci gülerek sustuğu zaman bir aralık arkadaşı -parlak siyah gözlü, derin kırkılmış gür sakallı bir genç- başıyla Ali Şekip’i işaret ederek sordu.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "sustuğu"
+        },
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "işaret"
+        }
+      ]
+    },
+    {
+      "cumle_id": 30,
+      "cumle": "İkisi de onun şakasını anlamamıştı.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 31,
+      "cumle": "Uzaktan vakayı takip eden kısa, kuru çocuk -Saip- yanlarına yaklaştı, yere düşen elma kabuğunu bir ucundan tutarak gösterdi, nükteyi izah etti: Onun rivayetine göre meyvelerin kabukları öyle tamam soyulursa şeytan çatlarmış!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 32,
+      "cumle": "O, Ali Şekip’in latifesini pek parlak buluyor, kırık kırık çirkin bir sinirli kahkahayla gülüyordu.",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "latifesini"
+        }
+      ]
+    },
+    {
+      "cumle_id": 33,
+      "cumle": "Şaireyn bundan zevk alamadılar, Raci:",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 34,
+      "cumle": "— Puf!.. dedi.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 35,
+      "cumle": "Soğuk!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 36,
+      "cumle": "Tahtessıfır 30!..",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 37,
+      "cumle": "Şunu Mir’at-ı Şuûn’un bir sahifesinde imza koymadan neşretseler herkes Ali Şekip’in olduğuna yemin ederdi.",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "yemin"
+        }
+      ]
+    },
+    {
+      "cumle_id": 38,
+      "cumle": "Başmuharrir işitmedi.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 39,
+      "cumle": "Kendi kendisine:",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 40,
+      "cumle": "— Şimdi de ötekini çatlatmalı, diyordu.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 41,
+      "cumle": "Ötede idare memuru -kısa, şişman; bıyıkları seyrek, o kadar ki yolunmuş zannolunur, yanakları kıpkırmızı, öyle ki berber, sakalından nişane bırakmamak için derisini soymuş kıyas edilir; hiçbir sinne sığmaz bir yaşta; bir adam ki yürürken yuvarlanıyor, otururken gömülüyor denebilir- şairlerin fırkasına döndü, kendisiyle eğlenmişler zannıyla:",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 42,
+      "cumle": "— Ahmet Şevki Efendi’nin burada olduğu unutulmamalı, dedi.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Şevki Efendi",
+          "kelime": "unutulmamalı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 43,
+      "cumle": "İşitenler güldüler, idare memurunun kendisinden bahsederken Ahmet Şevki Efendi demesinden herkes hoşlanırdı.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Şevki Efendi",
+          "kelime": "demesinden"
+        }
+      ]
+    },
+    {
+      "cumle_id": 44,
+      "cumle": "Elleri ceplerinde düşünen Ahmet Cemil hafifçe dönerek dudaklarının arasından bir şey söyledi, fakat işitilemedi.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "düşünen"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "söyledi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 45,
+      "cumle": "Bu aralık kısa, zayıf, kuru çocuk şairlerin yanından ayrılmış, tekrar sahib-i imtiyazın sırlarına rağbet göstermişti.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 46,
+      "cumle": "Bu sırada Hüseyin Baha Efendi matbaa idare işleri memurundan bahsederek ve muhatabının bir sözüne cevap vererek diyordu ki:",
+      "kisiler": [
+        {
+          "kisi": "Hüseyin Baha Efendi",
+          "kelime": "diyordu"
+        }
+      ]
+    },
+    {
+      "cumle_id": 47,
+      "cumle": "— Ne?",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 48,
+      "cumle": "İstikamet ha?",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 49,
+      "cumle": "Hay safderun hay!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 50,
+      "cumle": "Elini versen parmaklarını eksik bulursun.",
+      "kisiler": [
+        {
+          "kisi": "Hüseyin Baha Efendi",
+          "kelime": "versen"
+        }
+      ]
+    },
+    {
+      "cumle_id": 51,
+      "cumle": "Bu aralık Ali Şekip:",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "Bu"
+        },
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "aralık"
+        }
+      ]
+    },
+    {
+      "cumle_id": 52,
+      "cumle": "— Kahve… diye bağırdı.",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "bağırdı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 53,
+      "cumle": "Kahve içmeyecek miyiz?",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "içmeyecek"
+        }
+      ]
+    },
+    {
+      "cumle_id": 54,
+      "cumle": "Kahve!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 55,
+      "cumle": "O zaman, birden herkes bir şey eksik olduğunu, onu bekleyerek burada kaldıklarını hatırladılar.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 56,
+      "cumle": "Yedi ses bir nakarat gibi tekrar etti:",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "tekrar etti"
+        },
+        {
+          "kisi": "Hüseyin Nazmi",
+          "kelime": "tekrar etti"
+        },
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "tekrar etti"
+        },
+        {
+          "kisi": "Hüseyin Baha Efendi",
+          "kelime": "tekrar etti"
+        },
+        {
+          "kisi": "Ahmet Şevki Efendi",
+          "kelime": "tekrar etti"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "tekrar etti"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "tekrar etti"
+        }
+      ]
+    },
+    {
+      "cumle_id": 57,
+      "cumle": "— Kahve!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 58,
+      "cumle": "Kahve!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 59,
+      "cumle": "Sahib-i imtiyaz -Hüseyin Baha Efendi kendi isminden ziyade, sıfatının unvanıyla anılır- parmağıyla uzaktan kahve getiren uşağı gösterdi.",
+      "kisiler": [
+        {
+          "kisi": "Hüseyin Baha Efendi",
+          "kelime": "gösterdi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 60,
+      "cumle": "Bütün bu çılgın çocuklar ayaklarını vurarak, çırpınarak, bağırarak nakaratı tekrar ediyorlardı:",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "vurarak"
+        },
+        {
+          "kisi": "Hüseyin Nazmi",
+          "kelime": "vurarak"
+        },
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "vurarak"
+        }
+      ]
+    },
+    {
+      "cumle_id": 61,
+      "cumle": "— Kahve!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 62,
+      "cumle": "Kahve!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 63,
+      "cumle": "Eğlenmeye, gülmeye, bağırmaya vesile arayan bu gençler hep alkışladılar, güya bu gece neşelerine şu bir fincan kahveyle güzel bir hatime vereceklerdi.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 64,
+      "cumle": "Fincanları kapıştılar; kimisi ayakta durarak, kimisi bir sandalyenin kenarında ilişerek kahvesini içmeye başladı.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 65,
+      "cumle": "Tepsinin üstünde yalnız bir fincan fazla kalmıştı.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 66,
+      "cumle": "Uşak mütereddit bir nazarla etrafına baktı, ta ötede hâlâ o vaziyette düşünen Ahmet Cemil’i gördü, yaklaşarak dedi ki:",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "düşünen"
+        }
+      ]
+    },
+    {
+      "cumle_id": 67,
+      "cumle": "— Kahve sizin mi?",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "Kahve"
+        }
+      ]
+    },
+    {
+      "cumle_id": 68,
+      "cumle": "Ahmet Cemil, dalgın, cevap verdi:",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "cevap verdi"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "dalgın"
+        }
+      ]
+    },
+    {
+      "cumle_id": 69,
+      "cumle": "— Zannederim.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "Zannederim"
+        }
+      ]
+    },
+    {
+      "cumle_id": 70,
+      "cumle": "Sonra birdenbire doğruldu, elini fincanına uzatarak biraz ötede hâlâ Hüseyin Nazmi’yi, refiki Sait’le çekiştirmekte devam eden Raci’ye döndü, kuru bir sesle:",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "doğruldu"
+        },
+        {
+          "kisi": "Hüseyin Nazmi",
+          "kelime": "hâlâ"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "çekiştirmekte"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "çekiştirmekte"
+        }
+      ]
+    },
+    {
+      "cumle_id": 71,
+      "cumle": "— Demin Hüseyin Nazmi için bir şey söylüyordunuz, dedi.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "söylüyordunuz"
+        },
+        {
+          "kisi": "Hüseyin Nazmi",
+          "kelime": "Hüseyin Nazmi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 72,
+      "cumle": "O burada bulunsaydı ne cevap verirdi bilmem, fakat öyle zannediyorum ki sadece bir gülümsemeyle susardı.",
+      "kisiler": [
+        {
+          "kisi": "Hüseyin Nazmi",
+          "kelime": "susardı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 73,
+      "cumle": "Ahmet Cemil’in ağzından bu söz bir çırpıda, tereddütsüz çıkmıştı.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "çıkmıştı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 74,
+      "cumle": "Raci ilk önce bu tarzda muhatap oluşuna şaşırmış gibi göründü, sonra cevap vermek istedi:",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "şaşırmış"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "istedi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 75,
+      "cumle": "— Gencine-i Edep başmuharririni -bu sıfatı, istihfaf eden bir eda ile söyledi- herkesin sizin kadar takdir etmesi lazım gelmez.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "söyledi"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "takdir"
+        }
+      ]
+    },
+    {
+      "cumle_id": 76,
+      "cumle": "Siz birbirinizin yazdığını anlarsanız herkesin de sizin gibi anlamasına bir lüzum göremiyorum.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 77,
+      "cumle": "Şimdi herkes sükût etmişti.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 78,
+      "cumle": "Havanın içinde sanki bir şimşek çakmış, bir fırtınanın tutuşmak üzere olduğunu ihtar etmişti.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 79,
+      "cumle": "Sait boş fincanını sofraya koydu, Ali Şekip sekizinci elmanın kabuğunu tam çıkarmaktan sarf-ı nazar etti.",
+      "kisiler": [
+        {
+          "kisi": "Sait",
+          "kelime": "koydu"
+        },
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "çıkarmaktan"
+        }
+      ]
+    },
+    {
+      "cumle_id": 80,
+      "cumle": "Hüseyin Baha Efendi daha iyi dinlemek için, burnunun üstünden daima düşen gözlüğünü büsbütün salıverdi.",
+      "kisiler": [
+        {
+          "kisi": "Hüseyin Baha Efendi",
+          "kelime": "salıverdi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 81,
+      "cumle": "Kuru, kısa, zayıf çocuk biraz daha yaklaştı…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 82,
+      "cumle": "Herkes Ahmet Cemil’in başlamasını bekliyordu, bu uzun sarı saçlı genç hepsince bir başka fıtrata malik olmak üzere tanılır, o söze başlarken herkes bir hürmet hissiyle sükût ederdi.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "başlamasını"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "tanılır"
+        }
+      ]
+    },
+    {
+      "cumle_id": 83,
+      "cumle": "Fakat hepsi ümitlerinde aldandılar, o bekledikleri fırtına patlamadı; Ahmet Cemil hâlâ düşünmekte devam ediyormuşçasına tam bir lisan ve tavır itidali içinde dedi ki:",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "dedi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 84,
+      "cumle": "— Bu muhakeme tarzı, bilmem makbul olabilir mi?",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 85,
+      "cumle": "Sizin edebî fikirlerinize -şu son kelime Ahmet Cemil’in ince dudakları biraz basılarak ancak fark edilen bir istihzayla telaffuz olundu- herkes gibi ben de vâkıfım.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "telaffuz"
+        }
+      ]
+    },
+    {
+      "cumle_id": 86,
+      "cumle": "Buna şaşmak, garip bulmak şöyle dursun hatta aksine delalet edecek bir şey görsem, emin olunuz ki inanmak istemem.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "inanmak"
+        }
+      ]
+    },
+    {
+      "cumle_id": 87,
+      "cumle": "Sizi gücendirmek fikrine hizmet etmeyerek temin ederim ki zaten size meslek değiştirtmeye kalbimde küçük bir heves bile yoktur.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "temin ederim"
+        }
+      ]
+    },
+    {
+      "cumle_id": 88,
+      "cumle": "Ne olur, varsın bizi iltifata layık görmeyen o kadar arkadaşlar içinde şair Raci de bulunsun…",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "bulunsun"
+        }
+      ]
+    },
+    {
+      "cumle_id": 89,
+      "cumle": "Bugün Gencine-i Edep’in iki bin nüsha satılışına Hüseyin Nazmi sebeptir, diyorlar.",
+      "kisiler": [
+        {
+          "kisi": "Hüseyin Nazmi",
+          "kelime": "sebeptir"
+        }
+      ]
+    },
+    {
+      "cumle_id": 90,
+      "cumle": "Raci’yi hiçbiri sevmezdi.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "sevmezdi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 91,
+      "cumle": "Sârî bir tebessüm bütün dudakları dolaştı, herkeste bu sözlerden latif bir haz uyanıyordu.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "dolaştı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 92,
+      "cumle": "Raci istihfaf eden bir nazarla cevap vermeye çalışıyordu.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "vermeye"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "istihfaf"
+        }
+      ]
+    },
+    {
+      "cumle_id": 93,
+      "cumle": "Ahmet Cemil dinleyenlerin muhabbetine emin olan bir natûk itminanıyla mütebessim dudaklarını fincana uzattı, sözünde devamda mahsus gecikiyormuşçasına kahvesinden uzun bir yurdum içti, sonra dedi ki:",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "uzattı"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "içti"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "dedi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 94,
+      "cumle": "— Hüseyin Nazmi’yi tahkir vesilesi arayanları anlayamıyorum.",
+      "kisiler": [
+        {
+          "kisi": "Hüseyin Nazmi",
+          "kelime": "tahkir"
+        }
+      ]
+    },
+    {
+      "cumle_id": 95,
+      "cumle": "Her gün kucak kucak önümüze yığdığı o bediaları, edebiyat binasının o yeni esaslarını görmemek için insan gözlerini kapamak, bugün kaleminden taşan zafer sayhasını işitmemek için insan kulaklarını tıkamak lazım gelir. …",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "yığdığı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 96,
+      "cumle": "Latifelerle onu tevkif etmek istiyorsunuz, boş fikir!",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "tevkif"
+        }
+      ]
+    },
+    {
+      "cumle_id": 97,
+      "cumle": "Görmüyor musunuz ki bugün dehasının pınarı tehevvüre gelmiş bir nehir gibi akıyor; ileriye, daima ileriye akıyor!..",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "akıyor"
+        },
+        {
+          "kisi": "Hüseyin Nazmi",
+          "kelime": "akıyor"
+        }
+      ]
+    },
+    {
+      "cumle_id": 98,
+      "cumle": "Onun coşkun dalgalarına set mi çekebileceksiniz?",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 99,
+      "cumle": "Anlamıyor musunuz ki mümkün değil!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 100,
+      "cumle": "O en saf tepelerden atlayarak, en gönül okşayan vadilerde dolaşarak, en temiz kayalardan süzülerek büyüye büyüye yükseldi.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 101,
+      "cumle": "Düşmanları biraz ağızlarını açsalar boğulacaklar…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 102,
+      "cumle": "Saip -kısa, zayıf, kuru çocuk- hazzından ellerini ovuyordu.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 103,
+      "cumle": "Sait dayanamadı, arkadaşı Raci’den ayrıldı.",
+      "kisiler": [
+        {
+          "kisi": "Sait",
+          "kelime": "dayanamadı"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "ayrıldı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 104,
+      "cumle": "— Evet, dedi.",
+      "kisiler": [
+        {
+          "kisi": "Sait",
+          "kelime": "dedi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 105,
+      "cumle": "Ali Şekip gizlice Raci’yi gösterdi; Raci kinden, hasetten mürekkep bir hisle sanki boğuluyordu.",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "gösterdi"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "boğuluyordu"
+        }
+      ]
+    },
+    {
+      "cumle_id": 106,
+      "cumle": "Ahmet Cemil ince parmaklarıyla yumuşak sarı saçlarını taradı; gözleri yarı kaybolmuş, bir saniha dalgasıyla tutuşmuş kadar parlak çehresi -lambanın ziyasıyla yarı gölgeli bir levha şeklinde, kendisini dinleyen, bütün sözlerine iştirak ettikleri gözlerinde okunan bu arkadaşların karşısında-Raci’ye yarı dönük, yarı muhatap bir vaziyette devam etti:",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "taradı"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "yarı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 107,
+      "cumle": "— Siz şiirimizi bıraktıkları noktada sabit görmek istiyorsunuz, ama buna imkân olmayacağına bir türlü inanmak istemiyorsunuz…",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "bıraktıkları"
+        }
+      ]
+    },
+    {
+      "cumle_id": 108,
+      "cumle": "Raci’nin dudaklarında sanki istihfaf tebessümü donmuş, orada yapışmış gibi ne dağılıp ne açılıyordu.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "donmuş"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "yapışmış"
+        }
+      ]
+    },
+    {
+      "cumle_id": 109,
+      "cumle": "Ahmet Cemil’in yanaklarına hafif bir renk çıkıyor, dudaklarına bir ihtizaz geliyordu.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "geliyor"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "geliyordu"
+        }
+      ]
+    },
+    {
+      "cumle_id": 110,
+      "cumle": "Fakat sedası, saf bir ahenk kadar kulakları okşayan, ruha sıcaklık veren sedası -uçtukça pervaz kabiliyeti artan kırlangıçlar gibi- söyledikçe kuvvet buluyordu.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "okşayan"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "söyledikçe"
+        }
+      ]
+    },
+    {
+      "cumle_id": 111,
+      "cumle": "— Şiirin nasıl bir yol takip ettiğini anlamıyorsunuz.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "anlamıyorsunuz"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "anlamıyorsunuz"
+        }
+      ]
+    },
+    {
+      "cumle_id": 112,
+      "cumle": "Fuzulî’nin saf ve samimi şiirine tercüman olan o temiz lisanın üzerine sanat gibi, ziynet gibi iki belayı taslit etmişler; lisanda onlardan başka bir şey bırakmamışlar, öyle şeyler söylenmiş ki sahiplerine şair demekten ziyade kuyumcu denebilir.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 113,
+      "cumle": "Bir ucundan tutulsa da silkilse taş parçalarından başka bir şey dökülmeyecek…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 114,
+      "cumle": "Lisanı camid bir kütle hâline getirmişler.",
+      "kisiler": [
+        {
+          "kisi": "Hüseyin Nazmi",
+          "kelime": "getirmişler"
+        },
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "getirmişler"
+        }
+      ]
+    },
+    {
+      "cumle_id": 115,
+      "cumle": "Bakîler, Nedimler, o deha perisinin nasiyelerine ilahi bir nur koyduğu adamlar, bu lisandan, bu camid kütleden ne çıkarabileceklerinde mütehayyir kalmışlar; lisanı -üstünü örten tezeyyün ve tasannu yükünün altında zayıf, sarı, artık görülemeyecek belki yok denebilecek bir hâle gelen ruhu- Veysîlerin, Nergisîlerin eline vermişler; o güzel Türkçeye muamma söyletmişler.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 116,
+      "cumle": "Bunu inkâr etmek mümkün değil…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 117,
+      "cumle": "Dört yüz sene emekle lisanın üzerine yığılan bu kof şeyler işte nihayet zamanla yavaş yavaş sıyrılıp savruldu.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 118,
+      "cumle": "Ahmet Cemil şimdi kendisini unutmuş; yalnız göğsünü şişiren, dimağında muttarit darbelerle vuran bir sabit fikirle söylüyormuşçasına kimseye bakmayarak hatta söylediğine vâkıf olmayarak devam ediyor; bütün etrafında bulunanlar -güya bu genç natûktan çıkan mıknatısiyet nefesiyle tabiattan yüksek bir noktaya çekilmiş bir hâlde hareket etmeyerek, gözleri dalarak, nefeslerini zapt etmek isteyerek bir vaizin karşısında heyecandan uyuşmuş duranlar gibi- dinliyorlardı.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "söylüyormuşçasına"
+        }
+      ]
+    },
+    {
+      "cumle_id": 119,
+      "cumle": "— Bilseniz, şiirin nasıl bir lisana muhtaç olduğunu bilseniz!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 120,
+      "cumle": "Öyle bir lisan ki…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 121,
+      "cumle": "Neye teşbih edeyim, bilmem?",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 122,
+      "cumle": "Mütekellim bir ruh kadar beliğ olsun, bütün kederlerimize, neşelerimize, düşüncelerimize, o kalbin bin türlü inceliklerine, fikrin bin çeşit derinliklerine, heyecanlara, tehevvürlere tercüman olsun; bir lisan ki bizimle beraber gurubun mahzun renklerine dalsın düşünsün; bir lisan ki ruhumuzla beraber bir matemin yeisiyle ağlasın.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 123,
+      "cumle": "Bir lisan ki asabımızın heyecanına refakat ederek çırpınsın…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 124,
+      "cumle": "Hani ya bir kemanın telinde zapt olunamaz, anlaşılamaz, bir kaide altına alınamaz nağmeler olur ki ruhu titretir…",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "titretir"
+        }
+      ]
+    },
+    {
+      "cumle_id": 125,
+      "cumle": "Hani ya fecirden evvel afaka hafif bir renk imtizacıyla dağılmış sisler olur ki üzerlerinde tersim olunamaz, tayin edilemez akisler uçar; nazarlara buseler serper…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 126,
+      "cumle": "Hani ya bazı gözler olur ki sonsuz karanlıklarla dolu bir ufka açılmış kadar ölçülemez, nerede biteceğine vukuf kabil olamaz derinlikleri vardır, hissiyatı yutar…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 127,
+      "cumle": "İşte bir lisan istiyoruz ki onda o nağmeler, o renkler, o derinlikler olsun.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 128,
+      "cumle": "Fırtınalarla gürlesin, dalgalarla yuvarlansın, rüzgârlarla sarsılsın; sonra müteverrim bir kızın yatağı kenarına düşsün ağlasın, bir çocuğun beşiğine eğilsin gülsün, bir gencin ümitle parlayan nazarına saklansın.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 129,
+      "cumle": "Bir lisan…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 130,
+      "cumle": "Oh!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 131,
+      "cumle": "Saçma söylüyorum, zannedeceksiniz, bir lisan ki sanki tamamıyla bir insan olsun.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 132,
+      "cumle": "Ahmet Cemil’in titreyen sesinde terennüm eden saf ahenk, dehanın sihir asasına temas etmiş zannedilen çehresinde parlayan bir saniha yıldızı; lambanın hafif ziyası ve dalgalanan tütün dumanlan arasında yükseliyor görünen heyeti, ruhu okşayan bir nazım suretinde titrek dudaklarından dökülen bu sözler, sanki burada bulunanları bir cazibe dairesi içine almıştı.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "terennüm"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "parlayan"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "dökülen"
+        }
+      ]
+    },
+    {
+      "cumle_id": 133,
+      "cumle": "Ahmet Cemil’i bir seneden beri tanıyorlardı, geçen sene Mekteb-i Mülkiye’den çıkıp da matbuat âlemine atıldığı zamandan beri…",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "tanıyorlardı"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "atıldığı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 134,
+      "cumle": "Onu bir kere görmek, sevmek için kifayet etmişti, herkes severdi, daha doğrusu bir nevi hürmet ederdi.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 135,
+      "cumle": "Son söz üzerine Ahmet Cemil yorgun bir tavırla iskemlesine atıldı.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "atıldı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 136,
+      "cumle": "O son kelimeden sonra öyle bir hâle geldi ki hiç söylememiş, deminden beri orada sâkit, mütefekkir oturuyormuş zannolunurdu.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "geldi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 137,
+      "cumle": "Raci yüzü fena hâlde kızarmış olduğu hâlde yanına yaklaştı, ellerini sofranın kenarına dayayarak yarı istihza, yarı tehdit karışık bir tavırla dedi ki:",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "yaklaştı"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "dedi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 138,
+      "cumle": "— Bunlar öyle şişkin, fakat öyle boş sözlerdir ki içinde bir şey bulmak mümkün olamaz.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 139,
+      "cumle": "Ahmet Cemil cevap vermek istedi.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "istedi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 140,
+      "cumle": "Zaten sofrada umumi bir hareket olmuştu.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 141,
+      "cumle": "Raci’nin mukabelesi kargaşalığa geldi, şimdi bahçenin musiki takımı gece faslına başlamak üzereydi; kemanlar hazırlanıyor, kırık dökük nağme parçaları işitiliyor, bahçe memurlarından biri elinde şemalı değneğiyle dolaşarak halkın tekrar toplanmasına kadar idare maksadıyla söndürülen gazları yakıyordu.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "geldi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 142,
+      "cumle": "Hep ayağa kalkmışlar, şöyle bir iki devir yaptıktan sonra -bahçenin böyle yan ve tenha bir yerinde pineklemektense- ortalarda bir yerde oturmak istemişlerdi.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 143,
+      "cumle": "Hatta Ali Şekip ziyafetin hiçbir tarafında eksik bırakmamak üzere bir nargile ısmarlayacağını sahib-i imtiyaza hemen ima bile etmişti.",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "ısmarlayacağını"
+        }
+      ]
+    },
+    {
+      "cumle_id": 144,
+      "cumle": "Ahmet Cemil müsaade istedi; o, aydınlık ve kalabalık bir yere şu gizli ve yarı karanlık ciheti tercih ediyor, buradan ayaklarının altında serilen Haliç’in ve İstanbul’un münevver bir sema altında manzarasına karşı düşünmek istiyordu.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "istedi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 145,
+      "cumle": "Onlar ayrıldıkları vakit geniş bir nefes aldı, sanki büyük bir zahmetten kurtulmuş gibi kendisini yalnız, ötede beride yemek yiyen birkaç kişiden, ara sıra görünen iki üç sakit hizmetkârdan başka halktan; biraz ötede uyanmaya, harekete başlayan kalabalıktan uzak, düşünceleriyle yalnız kalmakta azim bir vicdan istirahati duydu.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 146,
+      "cumle": "Zaten mutadı olan perhizkârlığa rağmen bu gece şu ziyafet şerefine, biraz da arkadaşlarının ısrarına karşı -o da âdeti hilafına olarak- biraz mikyası geçmiş, biraz tahammülünden ziyade içmişti.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 147,
+      "cumle": "Şimdi yavaş yavaş beyninden süzülen bir şey; damarlarının içinden, kemiklerinin arasından hafif hafif râşeciklerle akarak; sanki bütün cismaniyetini, iradesini çekerek ayaklarından doğru çekiliyor, gidiyor, vücudunu mukavemet mümkün olmayan bir kuvvetle erite erite dağıtıyor gibiydi.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "çekiliyor"
+        }
+      ]
+    },
+    {
+      "cumle_id": 148,
+      "cumle": "O vakit bir muvakkat cehtle kendisini toplar; bir uçuruma yuvarlanmıyor, toprakların arasına süzülüp akmıyor olduğuna emniyet kesp etmek istiyormuşçasına gözlerini açar, ayaklarını çekerdi.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 149,
+      "cumle": "Arkadaşları Ahmet Cemil’i böyle bir halde bıraktılar, onlar gider gitmez dudaklarının arasından:",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "böyle"
+        }
+      ]
+    },
+    {
+      "cumle_id": 150,
+      "cumle": "— Aman, bu Raci! dedi.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "bu"
+        }
+      ]
+    },
+    {
+      "cumle_id": 151,
+      "cumle": "Bu adamdan, ilk muarefe dakikasından başlayarak duyduğu nefreti şu üç kelime tamamen izah ederdi.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "izah ederdi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 152,
+      "cumle": "Onu hiç sevmez, sevmemek mümkün olduğu kadar sevmezdi.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "sevmez"
+        }
+      ]
+    },
+    {
+      "cumle_id": 153,
+      "cumle": "Raci o adamlardan biriydi ki dünyaya hiçbir şey olmamaya mahkûm edilerek geldikleri halde her şey olmak isterler.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "olmak isterler"
+        }
+      ]
+    },
+    {
+      "cumle_id": 154,
+      "cumle": "Raci de en ziyade olamayacağı bir şey olmaya yelteniyordu: Şair…",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "olmaya"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "yelteniyordu"
+        }
+      ]
+    },
+    {
+      "cumle_id": 155,
+      "cumle": "Ahmet Cemil pekiyi bilirdi ki bu adam bilmem kimin bir gazeline nazire söylemek için bir gün Boğaziçi’nin ta Kavak iskelelerine kadar gidiş geliş seferini ihtiyar etmiş, on kuruş da masraftan çıkmıştı da ancak iki buçuk beyitle dört kafiye bulabilerek avdet etmişti.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "bilirdi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 156,
+      "cumle": "O vakit muzafferane matbaaya girdiği zaman Ahmet Cemil elindeki kâğıdın üzerinde yirmi otuz çizilmiş satır arasında sağ kalabilmiş altı mısra ile bir mısraın yalnız son kısmını -evet, son kısmını- görmüştü.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 157,
+      "cumle": "Aman ya Rabbi!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 158,
+      "cumle": "Şair Raci dedikleri işte buydu!..",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "buydu"
+        }
+      ]
+    },
+    {
+      "cumle_id": 159,
+      "cumle": "Bu kadar hiçlik ile beraber her meziyet sahibine düşman…",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "düşman"
+        }
+      ]
+    },
+    {
+      "cumle_id": 160,
+      "cumle": "Bunun bir güzel şeyi beğendiği, muktedir bir arkadaşı takdir ettiği daha görülmemiş.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "beğendiği"
+        }
+      ]
+    },
+    {
+      "cumle_id": 161,
+      "cumle": "Güya diğerlerinde bir meziyetin teslimi kendisinde bir noksan tevlit edecekmiş gibi bir küçük tahsin tebessümünü bile esirger.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "teslimi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 162,
+      "cumle": "Bu adamın beğendikleri yalnız ölülerden ibarettir.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "beğendikleri"
+        }
+      ]
+    },
+    {
+      "cumle_id": 163,
+      "cumle": "Ölüler, onlar artık fevkaladeleşmiş, şu edebiyat pazarından çekildikleri için rekabetten azade kalmışlardır.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 164,
+      "cumle": "Ahmet Cemil bir gün bir Garp edibinden naklen “Mezar taşı iştihar heykelinin kaidesidir” dediği zaman orada bulunan Raci’ye dönerek “Al, sana göre bir söz, öyle değil mi?” demişti.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "dedi"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "dönerek"
+        }
+      ]
+    },
+    {
+      "cumle_id": 165,
+      "cumle": "Bu yolda latifelerle Raci’yi kendisine düşman etmişti.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "düşman"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "etmişti"
+        }
+      ]
+    },
+    {
+      "cumle_id": 166,
+      "cumle": "Fakat ne beis var?",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 167,
+      "cumle": "Zaten Ahmet Cemil yalnız herkes tarafından takdir edilmiş olmakla onun husumetine hak kazanmış olmuyor muydu?",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "takdir edilmiş"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "husumetine"
+        }
+      ]
+    },
+    {
+      "cumle_id": 168,
+      "cumle": "Herkes tarafından takdir edilmiş olmak sözüne de Ahmet Cemil umumi bir vüsat vermez.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "vermez"
+        }
+      ]
+    },
+    {
+      "cumle_id": 169,
+      "cumle": "İnsanın olsa olsa kendi mesleği haricinde olanlarca yani bitaraflarca takdir edileceğine şüphe etmez.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 170,
+      "cumle": "Onu arkadaşları seviyorlardı, fakat o muhabbet içinde kim bilir ne kadar saklı kinler, ne derin hasetler mevcuttur!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 171,
+      "cumle": "Bugün kendisini takdir edenler yarın -kendisini düşürmeye sebep olabilecek bir şey yazsın- bakınız nasıl gülerler.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "takdir"
+        }
+      ]
+    },
+    {
+      "cumle_id": 172,
+      "cumle": "Ah!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 173,
+      "cumle": "Bu matbuat âlemi…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 174,
+      "cumle": "Bir seneden beri o âlemin az tecrübelerini mi görmüş, az acılıklarını mı tatmıştı!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 175,
+      "cumle": "Mektepte iken nasıl hülya ederdi!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 176,
+      "cumle": "Bugün kim bilir ne kadar gençler vardır ki o âlemde bir zevk tasavvur ederler, fakat bir kere o çirkin matbuat hayatına girseler…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 177,
+      "cumle": "Ahmet Cemil kin ve haset dedikçe hep Raci aklına gelir.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "dedikçe"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "aklına"
+        }
+      ]
+    },
+    {
+      "cumle_id": 178,
+      "cumle": "Bu adam matbuat âleminde bir cins mahlûkatın hususi numunesidir.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 179,
+      "cumle": "Tashihlere bakarken tertip yanlışlarına dikkat edecek yerde ötekinin berikinin hatalarını bulmaya dikkat eder.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 180,
+      "cumle": "Bir gün mesela Ahmet Cemil’in bir makalesinde yanlış bir izafet cümlesi bulduğu için bir hafta alay geçer.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "geçer"
+        }
+      ]
+    },
+    {
+      "cumle_id": 181,
+      "cumle": "Pek ziyade kaideşinaslıkla müftehirdir; Arapça, Acemce pekiyi bilmek iddiasındadır da bir kere Arapça bir ceridenin üç satırını tercüme edememişti.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "müftehirdir"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "tercüme edememişti"
+        }
+      ]
+    },
+    {
+      "cumle_id": 182,
+      "cumle": "Ceridede vazifesi muhbirlerin getirdiği havadisi tashihten ibaret kalır.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 183,
+      "cumle": "Ne vakit bir makaleciğe filan ihtiyaç görülse kendisine havale olunmasından korkarak akşam ziyade kaçırdığından bahisle sersem olduğundan dem vurur.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 184,
+      "cumle": "Matbaada onu kimse sevmez, hele idare memuru -o kendisine Ahmet Şevki Efendi diyen yuvarlak adam- Raci’den bahsolunsa ateş püskürür; onun kadar mahsuben para alan, matbaada kimse bulunmadığı zamanlar tesadüf ederse, gelen ilanların ücretini haczeden bir muharrir -işte matbaa işlerinde bulunalı on sene oluyor- hiç görmemişti.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Şevki Efendi",
+          "kelime": "ateş püskürür"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "bahsolunsa"
+        }
+      ]
+    },
+    {
+      "cumle_id": 185,
+      "cumle": "Ahmet Cemil, “Aman, bu Raci!” dediği zaman işte bütün bu tafsilat o üç kelimenin telaffuz tarzının içine sıkışmıştı.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "dedi"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "o"
+        }
+      ]
+    },
+    {
+      "cumle_id": 186,
+      "cumle": "Bakınız, başmuharrir Ali Şekip büsbütün başkadır.",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "başkadır"
+        }
+      ]
+    },
+    {
+      "cumle_id": 187,
+      "cumle": "Raci ile tam bir tezat teşkil eder.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "teşkil"
+        }
+      ]
+    },
+    {
+      "cumle_id": 188,
+      "cumle": "İri boylu, geniş omuzlu, açık çehreli, ancak otuz beş yaşında olan bu adam biraz safça -tabirde zarafet iltizam olunmasa- biraz budalaca olmakla beraber Mir’at-ı Şuûn yazı heyetinin en ziyade malumat sahibidir.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "olmakla"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "malumat sahibidir"
+        }
+      ]
+    },
+    {
+      "cumle_id": 189,
+      "cumle": "Hukuka nispeti vardır, çok kitap okumak sayesinde az çok her şeyden anlar, küçük yaşından beri matbuatta çalışmıştır, cihan siyasetinin en ehemmiyetten ari tafsilatı bile ezberindedir, sanki bir kamus-ı ulûm gibi beyninin içinde yapraklar döndükçe malumat tenevvü eder, hikmet-i tabiiyeye ait bir şey yanında idareye ait bir mebhasa tesadüf olunur, mamafih gayet mütevazıdır, bildiğinden emin olmayanlara mahsus bir korkaklıkla herkesten iyi konuşabileceği mebahiste sükûtu tercih etmek âdetidir.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "anlar"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "çalışmıştır"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "mütevazıdır"
+        }
+      ]
+    },
+    {
+      "cumle_id": 190,
+      "cumle": "Onun için kendisini tanıyanlar ondan hiç korkmazlar, yanında en saçma şeylerden bahsederler de o tashihten utanır, hatta Raci’nin gazellerini güzel bulmamaya bile cesaret edemez, zaten edebiyata kat’iyyen intisap iddia etmez.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "bulmamaya"
+        }
+      ]
+    },
+    {
+      "cumle_id": 191,
+      "cumle": "Bir gün bir fıkra yazmıştı da arkadaşlarına okumak için matbaaya getirdiği halde okuyamaksızın “Alay edecekseniz!",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "yazmıştı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 192,
+      "cumle": "Neme lazım?",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 193,
+      "cumle": "Bana siyasî makale yazmak ne güne duruyor?” diyerek yırtmıştı.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 194,
+      "cumle": "Onun için Ahmet Cemil de, bu bir küçük çocuk kadar utangaç adamın samimi bir dostudur.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "samimi"
+        }
+      ]
+    },
+    {
+      "cumle_id": 195,
+      "cumle": "Ali Şekip o adamlardandır ki insan, ellerini ellerine koyacak olur ise onlarda hissolunan saffet sıcaklığıyla hayatın birçok kötülüklerinden kalpte hâsıl olan buzların eridiğini duyar.",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "duyar"
+        }
+      ]
+    },
+    {
+      "cumle_id": 196,
+      "cumle": "Ahmet Cemil, Ali Şekip’in yalnız bir şeyini affedemez: O da bütün utangaçlığıyla beraber bu adamın ara sıra latife etmek istemesidir.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "affedemez"
+        },
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "istemesidir"
+        }
+      ]
+    },
+    {
+      "cumle_id": 197,
+      "cumle": "Bu saf yüreği incitmiş olmamak için Ahmet Cemil en tahammül olunmaz latifelerini bile hoş bulmuş gibi görünür.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "bulmuş"
+        },
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "incitmiş"
+        }
+      ]
+    },
+    {
+      "cumle_id": 198,
+      "cumle": "Onun latifeleriyle eğlenen bilhassa Raci ile Sait’tir.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "eğlenen"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "eğlenen"
+        }
+      ]
+    },
+    {
+      "cumle_id": 199,
+      "cumle": "Raci tab’en meftur olduğu hıyanete, Sait de şahsî tabiata malik olmayıp da ötekinin berikinin yaptığına imtisal âdetine uyarak, Ali Şekip’e ağız açtırmazlardı.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "meftur"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "uyarak"
+        },
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "ağız açtırmazlardı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 200,
+      "cumle": "Sait hakkında Ahmet Cemil’in vazıh bir fikri yoktur, çünkü Sait’in vazıh bir varlığı yoktur.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "vazıh"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "varlığı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 201,
+      "cumle": "Sait her suale “evet” diyen, her duyduğu fikre “Benim de fikrim budur” cevabını veren, fakat bütün bu dönekliği esasen beyni gayet hassas bir mahrek üzerinde çevrilmeye mahkûm olarak yaratılmış olmaktan başka bir sebeple ihtiyar etmeyen bir gençtir ki kötülük etmez, iyiliğe davet olunmazsa iyilik etmek aklına gelmez, şahsının mevcudiyetinde mefkudiyetinde şüphe edilir, hatta şiirine de katlanılabilir bir adam olduğu için Raci ile ekseriyet üzere aynı duyguda çıkmasına Ahmet Cemil gücenmez.",
+      "kisiler": [
+        {
+          "kisi": "Sait",
+          "kelime": "diyen"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "veren"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "yaratılmış"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "etmez"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "gelmez"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "katlanılabilir"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "çıkmasına"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "gücenmez"
+        }
+      ]
+    },
+    {
+      "cumle_id": 202,
+      "cumle": "Saip -kısa, zayıf, kuru çocuk- Ahmet Cemil’in sinirlerine dokunan işte bu mahlûktur.",
+      "kisiler": [
+        {
+          "kisi": "Sait",
+          "kelime": "dokunan"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "sinirlerine"
+        }
+      ]
+    },
+    {
+      "cumle_id": 203,
+      "cumle": "Bunun manzarasından duyduğu soğuk ürpermeyi hatta Raci hakkında bile hissetmez.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "hissetmez"
+        }
+      ]
+    },
+    {
+      "cumle_id": 204,
+      "cumle": "Saip; o, küçük kıtada yaratılmış, kemikleri vüsat bulamamış, adelatı kemiklerinin üstünde kurumuş, küçük gözlü, ufak yüzlü, daima ayakta, daima harekette, kulaklarıyla gözleri daima meşguliyette, bu dünyaya görülmeyecek şeyleri görmek ve işitilmeyecek şeyleri işitmek için gelmişçesine gözleri mesela Ali Şekip’in bilmem nerede nahiye müdürü olan eniştesine yazdığı bir mektubu yandan okumakla meşgul iken kulaklarını odanın köşesinde idare memuru Ahmet Şevki’nin -Ahmet Şevki Efendi’nin- kâğıtçıyı az para ile savmak için sarf ettiği belagate vakfeder.",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "yazdığı"
+        },
+        {
+          "kisi": "Ahmet Şevki Efendi",
+          "kelime": "savmak"
+        },
+        {
+          "kisi": "Ahmet Şevki Efendi",
+          "kelime": "vakfeder"
+        }
+      ]
+    },
+    {
+      "cumle_id": 205,
+      "cumle": "Onun için mesela çarşamba günü sahib-i imtiyaz Hüseyin Baha Efendi’nin evinde uskumru dolması olacağını bilir, çünkü bir gün evvel mürettip yamağı Emin’e: “İki okka alacaksın.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 206,
+      "cumle": "Dolmalık olacağını unutma!",
+      "kisiler": [
+        {
+          "kisi": "Sait",
+          "kelime": "unutma"
+        },
+        {
+          "kisi": "Hüseyin Baha Efendi",
+          "kelime": "dolmalık"
+        }
+      ]
+    },
+    {
+      "cumle_id": 207,
+      "cumle": "Geç kalırsan yarına yetişemez…” dediğini tamamıyla işitmiştir.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 208,
+      "cumle": "Raci parasız kaldığı vakit Ahmet Şevki Efendi’nin çekmecesinde para olup olmadığını Saip’ten tahkik eder, çünkü o behemehal çekmecenin bir tarafına atılan bir ilan ücretini görmüştür.",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "tahkik eder"
+        },
+        {
+          "kisi": "Ahmet Şevki Efendi",
+          "kelime": "çekmecesinde"
+        }
+      ]
+    },
+    {
+      "cumle_id": 209,
+      "cumle": "Mesela birkaç kişi arasında lakırdı esnasında bir söz gürültüye karışsın da anlaşılmasın, Saip’ten sorunuz, o mutlaka anlamıştır, size de anlatır.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 210,
+      "cumle": "Ona her yerde tesadüf olunur.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 211,
+      "cumle": "Matbaada herkesten ziyade işinin başına devam ettiği, bir kitapçının hesap defterini tuttuğu, sabahleyin mekteb-i hukuk derslerine gittiği halde Babıâli Caddesi’nden çıkarken bakınız, bir matbaa kapısında önüne geçen birisine mesela o gün Ahmet Cemil’in bir manzumesinin iki beytini okurken, biraz ötede tütüncü dükkânına uğrayarak filan risalenin filan nüshasının ne kadar sürüldüğünü tahkik ederken; matbaaya giriniz, yazıhanenin kenarında “Selanik hususi muhabirimizden aldığımız bir mektuptur” diye başladığı bir kâğıda suni bir mektup uydurmakla meşgul olurken görürsünüz.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "okurken"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "giriniz"
+        }
+      ]
+    },
+    {
+      "cumle_id": 212,
+      "cumle": "Matbaada herkesten ziyade o çalışır, mütenevvi makale yazar, ecnebi gazeteleri okur, tercüme eder, taşra mektuplarını hülasa eder.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 213,
+      "cumle": "Ahmet Cemil’in bu çocuk hakkında -çocuk diye maruftur, çünkü yirmi yaşını herhalde geçmiş olmakla beraber çocukluktan kurtulmamıştır- duyduğu şey…",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "duyduğu"
+        }
+      ]
+    },
+    {
+      "cumle_id": 214,
+      "cumle": "Bakınız, işte şimdi bile o aklına geldiği için vücudunda ürpermeye benzer bir şey duyuyor…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 215,
+      "cumle": "Ahmet Cemil’in sanki vücudunu iki kol tutmuş, sonu olmayan bir derinliğe çekiyordu.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "çekiyordu"
+        }
+      ]
+    },
+    {
+      "cumle_id": 216,
+      "cumle": "Kendisini toplamak istedi.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "toplamak"
+        }
+      ]
+    },
+    {
+      "cumle_id": 217,
+      "cumle": "Fakat fikrinin bütün iradesine malik olmakla beraber vücudunu istila eden o azim keselana mukavemet kabil değildi.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "malik"
+        }
+      ]
+    },
+    {
+      "cumle_id": 218,
+      "cumle": "O vakit nefsine bir cebir ile, sanki vücudundan yavaş yavaş uzanıp gidiyormuşçasına uyuşan bacaklarını çekti.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "çekti"
+        }
+      ]
+    },
+    {
+      "cumle_id": 219,
+      "cumle": "Bahçenin bu yüksek noktasının önünde yayılan bütün manzarayı, bir rüyanın silinmiş şekillerine benzeten bulanmış gözlerinde kâfi bir kuvvet toplamak istedi.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 220,
+      "cumle": "O aralık muzikanın uzaktan gelen ahengini taklit ederek kendisine biraz metanet vermiş olmak üzere hafifçe, belirsizce ıslık çalmaya başladı.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 221,
+      "cumle": "Şimdi Ali Şekip, Raci, Sait, Saip, bütün bu çehreler beyninden silinmişti; bu çalınan şeye aşina çıkıyordu, neydi?",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "silinmişti"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "silinmişti"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "silinmişti"
+        }
+      ]
+    },
+    {
+      "cumle_id": 222,
+      "cumle": "Neydi?",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 223,
+      "cumle": "Her vakit, bahçeye hemen her gelişinde dinlediği bir şey.",
+      "kisiler": [
+        {
+          "kisi": "Ali Şekip",
+          "kelime": "dinlediği"
+        },
+        {
+          "kisi": "Raci",
+          "kelime": "dinlediği"
+        },
+        {
+          "kisi": "Sait",
+          "kelime": "dinlediği"
+        }
+      ]
+    },
+    {
+      "cumle_id": 224,
+      "cumle": "O vakit aklına geldi.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 225,
+      "cumle": "Waldteufel’in bu meşhur valsini ne vakit dinlese bütün hayali inkişaf ederdi.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 226,
+      "cumle": "Onun ismini kendine mahsus şive ile tercüme etmişti: Bârân-ı elmas!",
+      "kisiler": [
+        {
+          "kisi": "Raci",
+          "kelime": "tercüme etmişti"
+        }
+      ]
+    },
+    {
+      "cumle_id": 227,
+      "cumle": "Ne güzel, ne hülyalar getiren, nasıl rüya âlemleri açan bir isim…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 228,
+      "cumle": "Bakınız, işte gözlerinin önünde gördüğü bu şeyler; başının üzerine açılan bu semada, yazın şu sıcak gecesine mahsus bir buğu ile örtülü zannolunan bu maîlikler içinde titriyormuş, dalgalanıyormuş kıyas edilen bütün bu yıldız alayları, bunlar bir bârân-ı elmas değil mi?",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 229,
+      "cumle": "İçkinin tesiri altında bulunarak süzülen gözlerinin önünde donuk mailikler üzerine avuç avuç sarı pullar serpilmiş sema sallanıyor, sallanıyor, şimdi karşısında tepelerin uyuyan sırtlarına dökülecek yahut denize doğru akan müphem levha yavaş yavaş, yüksele yüksele, yerler gökler gecenin bu aşk havası içinde azim, medit, vücudu yaka yaka eritip dağıtan bir buse ile birbirine sarılarak tek bir mevcut olacak zannediyordu.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "sallanıyor"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "yüksele"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "eritip"
+        }
+      ]
+    },
+    {
+      "cumle_id": 230,
+      "cumle": "Ah!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 231,
+      "cumle": "Bu bârân-ı elmas…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 232,
+      "cumle": "Bahçenin rakid havasını dağıtan, içinde bir aşk nefhası, sıcak ve baygın bir nefes gibi sanki ta göklerin sezilmeyen yüksekliklerinden dökülen bu nağmeler…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 233,
+      "cumle": "Kâh kalbin en derin noktalarından geliyormuşçasına derunî, pest, sanki sakit; kâh bir teessür feveranına inikas etmişçesine patlayarak, feryat ederek; bazen bir şikâyet nâlesi, bazen bir makhuriyet iniltisi…",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "geliyormuşçasına"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "patlayarak"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "feryat ederek"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "şikâyet"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "makhuriyet"
+        }
+      ]
+    },
+    {
+      "cumle_id": 234,
+      "cumle": "Şimdi Ahmet Cemil altından yer kaçıyor, başından sema uçuyor, vücudu bir boşluk içinde yuvarlanmaya başlıyor zannındaydı.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "kaçıyor"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "uçuyor"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "yuvarlanmaya"
+        }
+      ]
+    },
+    {
+      "cumle_id": 235,
+      "cumle": "Bârân-ı elmas!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 236,
+      "cumle": "İşte işte; sanki semalardan dökülen, karşısında şu bayırın eteğinde yer yer parıldayan, denizin siyahlıkları içinde şurada burada ışıldayan bu ziyalar; işte işte raks ediyor, yağıyor; onlar da bir bârân-ı elmas, fakat hayatta yüksek şeylere meftun olmuş gözler gibi aşağıdan yukarıya yağıyor; ta o semalara, o üzerinde gülümseyen nurlar, çalkalanan mailiklere doğru yağıyor.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 237,
+      "cumle": "Bir rüya içinde yahut sihir âlemi karşısındaydı; kemanların titreyen eninleri, flâvtanın kahkahaları, sanki bu aletlerden, bütün bu kirişlerle tahta veya bakır parçalarından sihirli bir nefesle canlanarak, kanatlanarak uçuşan küçük küçük nağmeler birbirine atılıyor; birinden ötekine bir hicran sedası, ötekinden bir ıstırap enini, şundan bir tahassür nâlesi, diğer birinden bir ümit cevabı çıkarak, bütün o biçare insan ruhuna mahsus acılıkların tatlılıkların hazinesi taşıyor, maî-siyah kelebekler gibi uçuşarak, birbirleriyle dudak dudağa bir visal içinde dağılıyorlar, yükseliyorlar; sonra bunlar o parlak semanın maîliklerine, şu muzlim denizin siyahlıklarına serpiliyor; işte işte şu aşağıya süzülen, şu yukarıya uçuşarak siyahlara bürünen soluk ziyalar!",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 238,
+      "cumle": "Bârân-ı elmas…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 239,
+      "cumle": "Son bir nağme tufanı ile nagihani bir karar bütün bu hayalat silsilesine hatime çekti.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 240,
+      "cumle": "Ahmet Cemil sanki bir rüyadan uyandı, etrafına baktı.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "uyandı"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "baktı"
+        }
+      ]
+    },
+    {
+      "cumle_id": 241,
+      "cumle": "Şimdi her şey hakikate ricat etmiş oldu.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "ricat"
+        }
+      ]
+    },
+    {
+      "cumle_id": 242,
+      "cumle": "Başını çevirdi, burada niçin bulunduğunu anlamak için düşündü, baktı, o vakit tahattur etti.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "düşündü"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "baktı"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "tahattur etti"
+        }
+      ]
+    },
+    {
+      "cumle_id": 243,
+      "cumle": "Arkadaşları şüphesiz orada, işte şuracıktan bir parçasını gördüğü bahçenin kalabalığı arasında olacaklardı.",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "gördüğü"
+        }
+      ]
+    },
+    {
+      "cumle_id": 244,
+      "cumle": "Onların yanına gitmeye ne lüzum var?",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 245,
+      "cumle": "Ta ötede dönen bir levhanın yalnız bir kısmı şeklinde gözünün önünden akıp giden şu seyrancılara, ağaçların arasında küme küme oturan bütün bu halka onun bir nispeti var mı ki gitsin de o kalabalığın içine atılsın?",
+      "kisiler": [
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "dönen"
+        },
+        {
+          "kisi": "Ahmet Cemil",
+          "kelime": "akıp"
+        }
+      ]
+    },
+    {
+      "cumle_id": 246,
+      "cumle": "O bu dünyada herkesten uzak, herkese yabancı değil mi?",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 247,
+      "cumle": "Şimdi kendisini biraz topluyor, şakaklarında hafif bir serinlik hissediyor, dimağını âteşîn bir bulutla örten buhar yavaş yavaş açılıyordu: Onun âlemi işte şu yavaş yavaş açılan beyninin içinde maî bir sema, o maî semanın içinde birçok gülümseyen ümit yıldızlarından ibaretti.",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 248,
+      "cumle": "Orada da bir bârân-ı elmas…",
+      "kisiler": []
+    },
+    {
+      "cumle_id": 249,
+      "cumle": "İşte gözlerini kapayınca görüyor: Maî bir sema altında azim bir sahra ki sabahın hüzünden ve neşeden, renkten ve zulmetten, sükûttan ve nağmeden, gölgeden ve hayalden; o yekdiğerinin hem aynı hem gayri zannolunan",
+      "kisiler": []
+    }
+  ]
+}

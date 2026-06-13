@@ -1,0 +1,313 @@
+{
+  "kitap": "Mai ve Siyah",
+  "karakterler": {
+    "Ahmet Cemil": {
+      "Chapter1": {
+        "sayim": {
+          "Mutluluk": 8,
+          "Üzüntü": 2,
+          "Kızgınlık": 12,
+          "Korku": 4,
+          "Tiksinti": 0,
+          "Şaşkınlık": 13,
+          "Nötr": 45
+        },
+        "duygulu_toplam": 39,
+        "yuzde": {
+          "Mutluluk": 20.5,
+          "Üzüntü": 5.1,
+          "Kızgınlık": 30.8,
+          "Korku": 10.3,
+          "Tiksinti": 0.0,
+          "Şaşkınlık": 33.3
+        },
+        "baskin_duygu": "Şaşkınlık"
+      },
+      "GENEL": {
+        "sayim": {
+          "Mutluluk": 8,
+          "Üzüntü": 2,
+          "Kızgınlık": 12,
+          "Korku": 4,
+          "Tiksinti": 0,
+          "Şaşkınlık": 13,
+          "Nötr": 45
+        },
+        "duygulu_toplam": 39,
+        "yuzde": {
+          "Mutluluk": 20.5,
+          "Üzüntü": 5.1,
+          "Kızgınlık": 30.8,
+          "Korku": 10.3,
+          "Tiksinti": 0.0,
+          "Şaşkınlık": 33.3
+        },
+        "baskin_duygu": "Şaşkınlık"
+      }
+    },
+    "Ahmet Şevki Efendi": {
+      "Chapter1": {
+        "sayim": {
+          "Mutluluk": 0,
+          "Üzüntü": 0,
+          "Kızgınlık": 2,
+          "Korku": 0,
+          "Tiksinti": 0,
+          "Şaşkınlık": 0,
+          "Nötr": 6
+        },
+        "duygulu_toplam": 2,
+        "yuzde": {
+          "Mutluluk": 0.0,
+          "Üzüntü": 0.0,
+          "Kızgınlık": 100.0,
+          "Korku": 0.0,
+          "Tiksinti": 0.0,
+          "Şaşkınlık": 0.0
+        },
+        "baskin_duygu": "Kızgınlık"
+      },
+      "GENEL": {
+        "sayim": {
+          "Mutluluk": 0,
+          "Üzüntü": 0,
+          "Kızgınlık": 2,
+          "Korku": 0,
+          "Tiksinti": 0,
+          "Şaşkınlık": 0,
+          "Nötr": 6
+        },
+        "duygulu_toplam": 2,
+        "yuzde": {
+          "Mutluluk": 0.0,
+          "Üzüntü": 0.0,
+          "Kızgınlık": 100.0,
+          "Korku": 0.0,
+          "Tiksinti": 0.0,
+          "Şaşkınlık": 0.0
+        },
+        "baskin_duygu": "Kızgınlık"
+      }
+    },
+    "Ali Şekip": {
+      "Chapter1": {
+        "sayim": {
+          "Mutluluk": 3,
+          "Üzüntü": 1,
+          "Kızgınlık": 2,
+          "Korku": 0,
+          "Tiksinti": 1,
+          "Şaşkınlık": 1,
+          "Nötr": 19
+        },
+        "duygulu_toplam": 8,
+        "yuzde": {
+          "Mutluluk": 37.5,
+          "Üzüntü": 12.5,
+          "Kızgınlık": 25.0,
+          "Korku": 0.0,
+          "Tiksinti": 12.5,
+          "Şaşkınlık": 12.5
+        },
+        "baskin_duygu": "Mutluluk"
+      },
+      "GENEL": {
+        "sayim": {
+          "Mutluluk": 3,
+          "Üzüntü": 1,
+          "Kızgınlık": 2,
+          "Korku": 0,
+          "Tiksinti": 1,
+          "Şaşkınlık": 1,
+          "Nötr": 19
+        },
+        "duygulu_toplam": 8,
+        "yuzde": {
+          "Mutluluk": 37.5,
+          "Üzüntü": 12.5,
+          "Kızgınlık": 25.0,
+          "Korku": 0.0,
+          "Tiksinti": 12.5,
+          "Şaşkınlık": 12.5
+        },
+        "baskin_duygu": "Mutluluk"
+      }
+    },
+    "Hüseyin Baha Efendi": {
+      "Chapter1": {
+        "sayim": {
+          "Mutluluk": 2,
+          "Üzüntü": 0,
+          "Kızgınlık": 0,
+          "Korku": 0,
+          "Tiksinti": 0,
+          "Şaşkınlık": 0,
+          "Nötr": 7
+        },
+        "duygulu_toplam": 2,
+        "yuzde": {
+          "Mutluluk": 100.0,
+          "Üzüntü": 0.0,
+          "Kızgınlık": 0.0,
+          "Korku": 0.0,
+          "Tiksinti": 0.0,
+          "Şaşkınlık": 0.0
+        },
+        "baskin_duygu": "Mutluluk"
+      },
+      "GENEL": {
+        "sayim": {
+          "Mutluluk": 2,
+          "Üzüntü": 0,
+          "Kızgınlık": 0,
+          "Korku": 0,
+          "Tiksinti": 0,
+          "Şaşkınlık": 0,
+          "Nötr": 7
+        },
+        "duygulu_toplam": 2,
+        "yuzde": {
+          "Mutluluk": 100.0,
+          "Üzüntü": 0.0,
+          "Kızgınlık": 0.0,
+          "Korku": 0.0,
+          "Tiksinti": 0.0,
+          "Şaşkınlık": 0.0
+        },
+        "baskin_duygu": "Mutluluk"
+      }
+    },
+    "Hüseyin Nazmi": {
+      "Chapter1": {
+        "sayim": {
+          "Mutluluk": 1,
+          "Üzüntü": 0,
+          "Kızgınlık": 0,
+          "Korku": 0,
+          "Tiksinti": 0,
+          "Şaşkınlık": 0,
+          "Nötr": 9
+        },
+        "duygulu_toplam": 1,
+        "yuzde": {
+          "Mutluluk": 100.0,
+          "Üzüntü": 0.0,
+          "Kızgınlık": 0.0,
+          "Korku": 0.0,
+          "Tiksinti": 0.0,
+          "Şaşkınlık": 0.0
+        },
+        "baskin_duygu": "Mutluluk"
+      },
+      "GENEL": {
+        "sayim": {
+          "Mutluluk": 1,
+          "Üzüntü": 0,
+          "Kızgınlık": 0,
+          "Korku": 0,
+          "Tiksinti": 0,
+          "Şaşkınlık": 0,
+          "Nötr": 9
+        },
+        "duygulu_toplam": 1,
+        "yuzde": {
+          "Mutluluk": 100.0,
+          "Üzüntü": 0.0,
+          "Kızgınlık": 0.0,
+          "Korku": 0.0,
+          "Tiksinti": 0.0,
+          "Şaşkınlık": 0.0
+        },
+        "baskin_duygu": "Mutluluk"
+      }
+    },
+    "Raci": {
+      "Chapter1": {
+        "sayim": {
+          "Mutluluk": 4,
+          "Üzüntü": 4,
+          "Kızgınlık": 14,
+          "Korku": 1,
+          "Tiksinti": 2,
+          "Şaşkınlık": 5,
+          "Nötr": 36
+        },
+        "duygulu_toplam": 30,
+        "yuzde": {
+          "Mutluluk": 13.3,
+          "Üzüntü": 13.3,
+          "Kızgınlık": 46.7,
+          "Korku": 3.3,
+          "Tiksinti": 6.7,
+          "Şaşkınlık": 16.7
+        },
+        "baskin_duygu": "Kızgınlık"
+      },
+      "GENEL": {
+        "sayim": {
+          "Mutluluk": 4,
+          "Üzüntü": 4,
+          "Kızgınlık": 14,
+          "Korku": 1,
+          "Tiksinti": 2,
+          "Şaşkınlık": 5,
+          "Nötr": 36
+        },
+        "duygulu_toplam": 30,
+        "yuzde": {
+          "Mutluluk": 13.3,
+          "Üzüntü": 13.3,
+          "Kızgınlık": 46.7,
+          "Korku": 3.3,
+          "Tiksinti": 6.7,
+          "Şaşkınlık": 16.7
+        },
+        "baskin_duygu": "Kızgınlık"
+      }
+    },
+    "Sait": {
+      "Chapter1": {
+        "sayim": {
+          "Mutluluk": 1,
+          "Üzüntü": 0,
+          "Kızgınlık": 1,
+          "Korku": 0,
+          "Tiksinti": 0,
+          "Şaşkınlık": 0,
+          "Nötr": 18
+        },
+        "duygulu_toplam": 2,
+        "yuzde": {
+          "Mutluluk": 50.0,
+          "Üzüntü": 0.0,
+          "Kızgınlık": 50.0,
+          "Korku": 0.0,
+          "Tiksinti": 0.0,
+          "Şaşkınlık": 0.0
+        },
+        "baskin_duygu": "Mutluluk"
+      },
+      "GENEL": {
+        "sayim": {
+          "Mutluluk": 1,
+          "Üzüntü": 0,
+          "Kızgınlık": 1,
+          "Korku": 0,
+          "Tiksinti": 0,
+          "Şaşkınlık": 0,
+          "Nötr": 18
+        },
+        "duygulu_toplam": 2,
+        "yuzde": {
+          "Mutluluk": 50.0,
+          "Üzüntü": 0.0,
+          "Kızgınlık": 50.0,
+          "Korku": 0.0,
+          "Tiksinti": 0.0,
+          "Şaşkınlık": 0.0
+        },
+        "baskin_duygu": "Mutluluk"
+      }
+    }
+  }
+}
